@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sample Page for Deployment on Render</title>
+</head>
+<body>
+<h1>Sample Page for Deployment on Render</h1>
+<ul>
+    <li><b>Name:</b> Evan Lewis</li>
+    <li><b>GitHub Location:</b> <a href="https://github.com/evanlewis04/elewis04TERP">https://github.com/evanlewis04/elewis04TERP</a></li>
+    <li><b>Render Location:</b> <a href="https://YOUR-RENDER-URL.onrender.com/">https://YOUR-RENDER-URL.onrender.com/</a></li>
+    <li><b>Clearing Database Movies:</b> <a href="https://YOUR-RENDER-URL.onrender.com/clearCollection">https://YOUR-RENDER-URL.onrender.com/clearCollection</a></li>
+    <li><b>Inserting Movies:</b> <a href="https://YOUR-RENDER-URL.onrender.com/insertMovies">https://YOUR-RENDER-URL.onrender.com/insertMovies</a></li>
+    <li><b>List Movies:</b> <a href="https://YOUR-RENDER-URL.onrender.com/listMovies">https://YOUR-RENDER-URL.onrender.com/listMovies</a></li>
+</ul>
+</body>
+</html>
